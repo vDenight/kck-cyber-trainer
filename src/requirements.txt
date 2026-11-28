@@ -1,0 +1,7 @@
+# Zależności startowe. Po uruchomieniu działającego środowiska zastąp tę listę
+# wynikiem: python -m pip freeze > requirements.txt
+SpeechRecognition
+PyAudio
+translate
+pyttsx3
+pytest
