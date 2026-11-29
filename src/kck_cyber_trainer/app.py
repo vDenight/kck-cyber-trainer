@@ -10,9 +10,8 @@ Stany: WYBÓR JĘZYKA -> SŁUCHANIE -> ROZPOZNAWANIE -> TŁUMACZENIE -> ODCZYT
 import logging
 import time
 from enum import Enum, auto
-
-from commands import normalize, parse_command
-from errors import (ListenTimeout, UnknownSpeech, MicrophoneError,
+from kck_cyber_trainer.commands import normalize, parse_command
+from kck_cyber_trainer.errors import (ListenTimeout, UnknownSpeech, MicrophoneError,
                     RecognitionError, TranslationError, SpeechError)
 
 log = logging.getLogger(__name__)

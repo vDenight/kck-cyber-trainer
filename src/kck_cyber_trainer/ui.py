@@ -1,5 +1,5 @@
 """Interfejs tekstowy (konsola): bieżący kierunek, stan, tekst źródłowy i tłumaczenie."""
-from app import State
+from kck_cyber_trainer.app import State
 
 STATE_TEXT = {
     State.LANGUAGE_SELECT: "WYBÓR JĘZYKA - słucham komendy",

@@ -11,7 +11,7 @@ import pyttsx3
 import speech_recognition as sr
 from translate import Translator
 
-from errors import (ListenTimeout, UnknownSpeech, MicrophoneError,
+from kck_cyber_trainer.errors import (ListenTimeout, UnknownSpeech, MicrophoneError,
                     RecognitionError, TranslationError, SpeechError)
 
 log = logging.getLogger(__name__)
@@ -49,7 +49,7 @@ class MicListener:
     """Nagrywa jedną wypowiedź. Strumień audio jest otwarty tylko na czas słuchania,
     więc mikrofon nie nagrywa podczas komunikatów i odczytu tłumaczenia."""
 
-    def __init__(self, recognizer, timeout=5, phrase_time_limit=8,
+    def __init__(self, recognizer, timeout=3, phrase_time_limit=4,
                  calibration_s=1.0, device_index=None,
                  on_calibrating=None, on_ready=None):
         self.recognizer = recognizer

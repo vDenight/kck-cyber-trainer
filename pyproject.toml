@@ -4,4 +4,17 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pyaudio>=0.2.14",
+    "pytest>=9.2.0",
+    "pyttsx3>=2.99",
+    "speechrecognition>=3.18.0",
+    "translate>=3.8.1",
+]
+
+[project.scripts]
+app = "kck_cyber_trainer.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

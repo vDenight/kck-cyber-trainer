@@ -12,14 +12,14 @@ import sys
 
 try:
     import speech_recognition as sr
-    from services import (MicListener, GoogleRecognizer, MyMemoryTranslator,
+    from kck_cyber_trainer.services import (MicListener, GoogleRecognizer, MyMemoryTranslator,
                           Pyttsx3Speaker, list_voices)
 except ImportError as e:
     sys.exit(f"Brak wymaganej biblioteki: {e}\n"
              "Zainstaluj zależności: python -m pip install -r requirements.txt")
 
-from app import App
-from ui import ConsoleUI
+from kck_cyber_trainer.app import App
+from kck_cyber_trainer.ui import ConsoleUI
 
 
 def parse_args():
@@ -39,7 +39,7 @@ def parse_args():
 
 def main():
     args = parse_args()
-    logging.basicConfig(filename="app.log", level=logging.INFO, encoding="utf-8",
+    logging.basicConfig(filename="../app.log", level=logging.INFO, encoding="utf-8",
                         format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
     if args.list_mics:
