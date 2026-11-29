@@ -13,3 +13,10 @@
 2026-11-28 21:13:56,972 INFO app: Czasy: rozpoznanie 0.34 s, tłumaczenie 0.96 s (słowa: 1)
 2026-11-28 21:14:11,111 INFO app: Czasy: rozpoznanie 0.34 s, tłumaczenie 0.92 s (słowa: 2)
 2026-11-28 21:14:26,413 INFO services: Mikrofon: brak otwartych strumieni
+2026-11-29 09:23:32,652 INFO comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\wikiipawel\\PycharmProjects\\kck-cyber-trainer\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-29 09:23:32,652 INFO comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\wikiipawel\PycharmProjects\kck-cyber-trainer\.venv\Lib\site-packages\comtypes\gen'
+2026-11-29 09:23:57,324 INFO app: Czasy: rozpoznanie 0.34 s, tłumaczenie 0.89 s (słowa: 1)
+2026-11-29 09:24:34,006 INFO services: Mikrofon: brak otwartych strumieni
+2026-11-29 09:25:15,009 INFO comtypes.client._code_cache: Imported existing <module 'comtypes.gen' from 'C:\\Users\\wikiipawel\\PycharmProjects\\kck-cyber-trainer\\.venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-11-29 09:25:15,009 INFO comtypes.client._code_cache: Using writeable comtypes cache directory: 'C:\Users\wikiipawel\PycharmProjects\kck-cyber-trainer\.venv\Lib\site-packages\comtypes\gen'
+2026-11-29 09:26:10,022 INFO services: Mikrofon: brak otwartych strumieni

@@ -1,13 +1,8 @@
-"""Własne wyjątki aplikacji - niezależne od użytych bibliotek.
 
-Adaptery (services.py) zamieniają błędy SpeechRecognition, translate i pyttsx3
-na poniższe wyjątki, dzięki czemu logika (app.py) nie zna szczegółów bibliotek.
-"""
 
 
 class AppError(Exception):
-    """Bazowy wyjątek aplikacji."""
-
+ """Bazowy blad"""
 
 class ListenTimeout(AppError):
     """Nie wykryto początku wypowiedzi w zadanym czasie."""
@@ -18,7 +13,7 @@ class UnknownSpeech(AppError):
 
 
 class MicrophoneError(AppError):
-    """Mikrofon niedostępny (brak urządzenia, brak uprawnień, brak PyAudio)."""
+    """Mikrofon niedostępny"""
 
 
 class RecognitionError(AppError):

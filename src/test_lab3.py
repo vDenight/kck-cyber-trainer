@@ -2,23 +2,15 @@
 KCK Lab 3 - testy automatyczne T1..T11 (z atrapami mikrofonu, tłumacza i syntezy).
 
 Uruchomienie:   python -m pip install pytest
-                pytest -v test_lab3.py
-
-Oczekiwana struktura projektu (kontrakt, który musi spełnić Twój kod):
+                pytest -v src/test_lab3.py
 
   errors.py    - wyjątki: ListenTimeout, UnknownSpeech, MicrophoneError,
                  RecognitionError, TranslationError, SpeechError
   commands.py  - normalize(text) -> str
                  parse_command(text) -> "pl" | "en" | "quit" | None
-  app.py       - enum State: LANGUAGE_SELECT, LISTENING, RECOGNIZING,
-                 TRANSLATING, SPEAKING, ERROR, END
-                 class App(listener, recognizer, translator, speaker, ui)
-                   .direction -> None | "pl" | "en"   (język WEJŚCIOWY)
-                   .run()  - pętla główna; kończy się po komendzie "quit",
-                             błędzie mikrofonu lub KeyboardInterrupt;
-                             zawsze woła listener.close()
 
-Adaptery (w wersji produkcyjnej opakowują SpeechRecognition / translate / pyttsx3):
+
+Adaptery:
   listener.listen()                  -> audio | ListenTimeout | MicrophoneError
   listener.close()
   recognizer.recognize(audio, lang)  -> str  | UnknownSpeech | RecognitionError
@@ -42,9 +34,6 @@ from commands import normalize, parse_command
 from app import App, State
 
 
-# --------------------------------------------------------------------------
-# Skrypt wejścia: elementy "nagrań" podawanych aplikacji
-# --------------------------------------------------------------------------
 def say(text):
     return ("say", text)
 

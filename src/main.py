@@ -28,7 +28,7 @@ def parse_args():
     p.add_argument("--phrase-limit", type=float, default=8, help="maksymalna długość wypowiedzi [s]")
     p.add_argument("--pause", type=float, default=0.8, help="cisza kończąca wypowiedź [s]")
     p.add_argument("--calibration", type=float, default=1.0, help="czas kalibracji tła [s]")
-    p.add_argument("--rate", type=int, default=150, help="tempo syntezy [słowa/min]")
+    p.add_argument("--rate", type=int, default=150, help="[słowa/min]")
     p.add_argument("--net-timeout", type=float, default=10, help="limit czasu usług sieciowych [s]")
     p.add_argument("--mic-index", type=int, default=None, help="numer urządzenia wejściowego")
     p.add_argument("--beep", action="store_true", help="sygnał dźwiękowy przy gotowości")

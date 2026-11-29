@@ -13,6 +13,7 @@ COMMANDS = {
     "polish": "pl",
     "angielski": "en",
     "english": "en",
+    "zakoncz": "quit",
     "bywaj": "quit",
     "goodbye": "quit",
     "good bye": "quit",
@@ -20,7 +21,7 @@ COMMANDS = {
 
 
 def normalize(text: str) -> str:
-    """Małe litery, pojedyncze odstępy, bez końcowej interpunkcji i spacji."""
+    """Zamiana na male litery bez duzych ilosci odstepow, """
     text = " ".join(text.lower().split())
     return text.rstrip(_TRAILING_PUNCTUATION + " ")
 

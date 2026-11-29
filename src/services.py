@@ -23,7 +23,7 @@ def call_with_timeout(func, timeout):
     """Wywołuje func() z limitem czasu.
 
     Biblioteka `translate` nie udostępnia parametru timeout, więc wywołanie idzie do
-    wątku-demona. Po przekroczeniu limitu wątek może jeszcze chwilę działać w tle,
+    do osobnego wątku w trybie daemon. Po przekroczeniu limitu wątek może jeszcze chwilę działać w tle,
     ale aplikacja nie zawiesza się i może przyjąć kolejną wypowiedź.
     """
     box = {}
@@ -140,8 +140,7 @@ def _voice_description(voice):
 
 
 class Pyttsx3Speaker:
-    """Lokalna synteza mowy. Silnik tworzymy przy każdym odczycie - omija to znane
-    problemy `runAndWait()` przy wielokrotnym użyciu tego samego silnika."""
+    """Lokalna synteza mowy. Silnik tworzymy przy każdym odczycie"""
 
     def __init__(self, rate=150, voice_ids=None):
         self.rate = rate
