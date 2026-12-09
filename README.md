@@ -11,9 +11,10 @@ in real time and provide immediate audio feedback.
 
 ## Architecture
 
-The simplified architecture of the application is shown on a diagram below:
+The simplified architecture of the application is shown on a diagrams below:
 
 ![img](docs/kck_archi.jpg)
+![img](docs/kck_archi2.png)
 
 ## Repository Structure
 
