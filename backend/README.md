@@ -57,8 +57,6 @@ Start the FastAPI development server with hot-reload on `http://127.0.0.1:8000`:
 uv run app
 ```
 
-*(You can also use `uv run poe dev` if configured in `pyproject.toml`.)*
-
 ## Development Commands (`poe`)
 
 Some of the tasks shortcuts are defined via **Poe the Poet** (`poethepoet`) in `pyproject.toml` and executed through
